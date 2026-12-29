@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PayProof app · Sample workspace</title>
+  <meta name="description" content="PayProof accounts payable inbox with sample invoices, field provenance, and approval checks.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/brand.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sample-banner" role="status">
+    <strong>Sample workspace.</strong> Maple Street Kitchen and every vendor on this screen are fictional. Nothing here pays a real bill.
+  </div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand-lockup" href="index.html">
+        <img src="assets/logo.svg" alt="">
+        <span class="brand-word">PayProof</span>
+      </a>
+      <nav class="side-nav" aria-label="App">
+        <a href="#/inbox" data-nav="inbox">Inbox</a>
+        <a href="#/vendors" data-nav="vendors">Vendors</a>
+        <a href="#/approvals" data-nav="approvals">Approval rules</a>
+        <a href="#/payments" data-nav="payments">Payment run</a>
+        <a href="#/exports" data-nav="exports">Exports</a>
+        <a href="#/activity" data-nav="activity">Activity</a>
+        <a href="#/settings" data-nav="settings">Settings</a>
+      </nav>
+      <div class="side-foot">
+        Humans approve every bill.<br>
+        PayProof never sends a payment.
+      </div>
+    </aside>
+    <main class="app-main" id="main">
+      <div class="topbar">
+        <div>
+          <button class="btn btn-secondary btn-small menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+          <h1 id="pageTitle">Inbox</h1>
+        </div>
+        <div class="toolbar">
+          <a class="btn btn-secondary btn-small" href="index.html">Back to site</a>
+          <button class="btn btn-secondary btn-small" type="button" id="resetBtn">Reset sample data</button>
+        </div>
+      </div>
+      <div id="view"></div>
+    </main>
+  </div>
+  <div class="toast-stack" id="toasts" aria-live="polite"></div>
+  <script src="js/sample-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/checks.js"></script>
+  <script src="js/invoice-doc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

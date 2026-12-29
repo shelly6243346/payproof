@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PayProof · See where every invoice number came from</title>
+  <meta name="description" content="PayProof is an accounts payable inbox for small businesses. It reads vendor invoices, shows the source of every extracted field, and waits for a person to approve every bill.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/brand.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sample-banner">Sample product demo. Vendors, invoices, and prices on this site are fictional.</div>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand-lockup" href="index.html">
+        <img src="assets/logo.svg" alt="">
+        <span class="brand-word">PayProof</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#provenance">Provenance</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="btn btn-small" href="app.html">Open the app</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Accounts payable for small teams</span>
+        <h1>Read every vendor bill. See exactly where each number came from.</h1>
+        <p class="lede">PayProof is an AI accounts-payable inbox for restaurants, contractors, clinics, agencies, and the bookkeepers who support them. Invoices arrive as PDFs, photos, or email. PayProof extracts the fields, highlights the source on the page, and runs the checks that catch duplicates, price jumps, math errors, and bank-detail fraud. A person still approves every bill.</p>
+        <div class="hero-actions">
+          <a class="btn" href="app.html">Try the sample workspace</a>
+          <a class="btn btn-secondary" href="#waitlist">Join the waitlist</a>
+        </div>
+        <p class="hero-note">The live app uses sample data. Nothing is paid automatically.</p>
+      </div>
+      <figure class="hero-card">
+        <div class="doc-stage" id="heroDoc"></div>
+        <figcaption>Sample invoice from fictional vendor Harbor &amp; Hearth Produce. Click a field in the provenance section below to highlight its source.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="problem">
+      <p class="section-kicker">The problem</p>
+      <h2>Vendor bills still arrive as a pile of PDFs, photos, and forwarded emails.</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Typing is slow and easy to get wrong</h3>
+          <p class="muted">Someone still keys vendor, invoice number, dates, PO, line items, tax, and totals into the books. A mistyped total or a skipped line becomes a payment error.</p>
+        </article>
+        <article class="card">
+          <h3>Extracted numbers are hard to trust</h3>
+          <p class="muted">If software fills in a total, the owner still has to hunt through the page to see whether that total is real. Without a source highlight, review takes as long as typing.</p>
+        </article>
+        <article class="card">
+          <h3>Fraud and duplicates hide in the pile</h3>
+          <p class="muted">A second copy of the same invoice, a quiet price increase, or a new bank account on the remit-to line can slip through when the inbox is busy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <p class="section-kicker">Features</p>
+      <h2>An inbox that shows its work.</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Field provenance</h3>
+          <p class="muted">Click any extracted value and the invoice image highlights the exact spot it came from, with a confidence score.</p>
+        </article>
+        <article class="card">
+          <h3>Duplicate detection</h3>
+          <p class="muted">PayProof flags a second copy of the same vendor invoice number before anyone pays it twice.</p>
+        </article>
+        <article class="card">
+          <h3>Price-change alerts</h3>
+          <p class="muted">Each line is compared with the last invoice and the agreed price list, so a quiet increase is visible.</p>
+        </article>
+        <article class="card">
+          <h3>Math checks</h3>
+          <p class="muted">Quantity times unit price, line totals, tax, and the invoice total are checked against each other.</p>
+        </article>
+        <article class="card">
+          <h3>3-way match</h3>
+          <p class="muted">When a PO is present, PayProof compares the invoice with the purchase order and the receiving record.</p>
+        </article>
+        <article class="card">
+          <h3>Bank-detail fraud alert</h3>
+          <p class="muted">If remit-to bank details differ from the vendor record, the bill is flagged so someone can call the vendor on a known number.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <p class="section-kicker">How it works</p>
+      <h2>From inbox to export, with a person in the loop.</h2>
+      <div class="steps">
+        <article class="step">
+          <h3>Collect the bill</h3>
+          <p class="muted">Drop in a PDF, photo, email, or a CSV of bills. New files wait as pending extraction.</p>
+        </article>
+        <article class="step">
+          <h3>Read and highlight</h3>
+          <p class="muted">PayProof extracts vendor, invoice number, dates, PO, lines, tax, total, terms, and remit-to details, then shows the source of each field.</p>
+        </article>
+        <article class="step">
+          <h3>Review the checks</h3>
+          <p class="muted">Duplicates, price changes, math, 3-way match, and bank changes sit beside the document. Approve, hold, or reject with a note.</p>
+        </article>
+        <article class="step">
+          <h3>Export and plan</h3>
+          <p class="muted">Approved bills download as QuickBooks Online or Xero CSV. The payment-run planner sorts by due date and early-pay discount. Nothing pays automatically.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="provenance">
+      <p class="section-kicker">Provenance showcase</p>
+      <h2>Click a field. The sample invoice shows the source.</h2>
+      <p class="lede">This is the review habit PayProof is built around. The document is a fictional sample, labeled as such on the page.</p>
+      <div class="prov-demo">
+        <div class="doc-stage" id="provStage"></div>
+        <div class="prov-fields" id="provFields"></div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <p class="section-kicker">Pricing</p>
+      <h2>Simple plans for a small shop or a bookkeeping practice.</h2>
+      <p class="muted">These prices are hypothetical placeholders for this demo. They are not an offer to sell.</p>
+      <div class="price-grid">
+        <article class="card">
+          <span class="hypo">Hypothetical price</span>
+          <h3>Counter</h3>
+          <p class="price">$49<span class="muted" style="font-size:1rem"> / month</span></p>
+          <p class="muted">One location, up to 50 invoices a month, provenance review, and CSV export.</p>
+        </article>
+        <article class="card">
+          <span class="hypo">Hypothetical price</span>
+          <h3>Practice</h3>
+          <p class="price">$129<span class="muted" style="font-size:1rem"> / month</span></p>
+          <p class="muted">For bookkeepers with up to five client workspaces, approval rules, and vendor history.</p>
+        </article>
+        <article class="card">
+          <span class="hypo">Hypothetical price</span>
+          <h3>Firm</h3>
+          <p class="price">$299<span class="muted" style="font-size:1rem"> / month</span></p>
+          <p class="muted">Higher volume, payment-run planning, and a shared audit log for the office.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <p class="section-kicker">FAQ</p>
+      <h2>Questions owners and bookkeepers ask first.</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Does PayProof pay vendors?</summary>
+          <p>No. People approve every bill. PayProof can plan a payment run and export approved bills. It does not send money.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What does field provenance mean?</summary>
+          <p>Every extracted value is tied to a spot on the invoice image. Click the value and that spot highlights, with a confidence score, so you can check the reading against the page.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Who is this for?</summary>
+          <p>Small businesses with about 5 to 100 employees, including restaurants, contractors, clinics, and agencies, plus the bookkeepers who keep their bills moving.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I export to QuickBooks or Xero?</summary>
+          <p>Yes. Approved bills download as CSV formatted for QuickBooks Online or Xero bill import.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is the data on this site real?</summary>
+          <p>No. Maple Street Kitchen and every vendor in the sample workspace are fictional. The banner on each page says so.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need an account to try it?</summary>
+          <p>No. Open the app and use the sample workspace. Your clicks stay in this browser.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="waitlist">
+      <div class="waitlist">
+        <h2>Join the waitlist</h2>
+        <p>Tell us who you are. This demo stores the form in your browser only.</p>
+        <form id="waitlistForm">
+          <label class="sr-only" for="wlName">Name</label>
+          <input id="wlName" name="name" required placeholder="Your name" autocomplete="name">
+          <label class="sr-only" for="wlEmail">Email</label>
+          <input id="wlEmail" name="email" type="email" required placeholder="Work email" autocomplete="email">
+          <label class="sr-only" for="wlRole">Role</label>
+          <select id="wlRole" name="role">
+            <option>Owner</option>
+            <option>Bookkeeper</option>
+            <option>Office manager</option>
+          </select>
+          <button class="btn" type="submit">Join waitlist</button>
+        </form>
+        <div class="thanks" id="waitlistThanks" hidden>
+          <p>Thank you. You are on the waitlist for <strong data-email></strong>. We saved this in your browser for the demo.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="brand-lockup" href="index.html">
+          <img src="assets/logo.svg" alt="">
+          <span class="brand-word">PayProof</span>
+        </a>
+        <p>Accounts payable with the source of every number in view.</p>
+      </div>
+      <div>
+        <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="app.html">Open the app</a></p>
+        <p>© 2026 PayProof demo. Sample data only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/invoice-doc.js"></script>
+  <script src="js/landing.js"></script>
+  <script>
+    (function () {
+      var hero = document.getElementById("heroDoc");
+      if (hero && window.PayProofDoc) {
+        hero.innerHTML = PayProofDoc.render({
+          vendorName: "Harbor & Hearth Produce",
+          invoiceNumber: "HH-10482",
+          invoiceDate: "2026-12-21",
+          dueDate: "2027-01-05",
+          po: "PO-4390",
+          terms: "Net 15",
+          tax: 0,
+          subtotal: 414,
+          total: 414,
+          remitTo: "Harbor & Hearth Produce, PO Box 188, Hood River, OR 97031",
+          bankName: "Cedar Ridge Credit Union",
+          accountLast4: "4419",
+          routingLast4: "2210",
+          status: "needs_review",
+          lines: [
+            { desc: "Roma tomatoes, 25 lb", qty: 8, unit: 28.5, amount: 228 },
+            { desc: "Romaine hearts, 24 ct", qty: 6, unit: 31, amount: 186 }
+          ]
+        }, "total").svg;
+      }
+    })();
+  </script>
+</body>
+</html>

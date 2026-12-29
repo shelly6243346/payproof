@@ -1,0 +1,172 @@
+:root {
+  --ink: #10242c;
+  --ink-soft: #3d5560;
+  --muted: #5d7380;
+  --paper: #f4efe6;
+  --cream: #fbf8f3;
+  --card: #ffffff;
+  --teal: #0f6e6b;
+  --teal-dark: #0a4f4d;
+  --teal-deep: #0f3d3e;
+  --gold: #c4842a;
+  --gold-soft: #f3e2c4;
+  --rose: #b42318;
+  --rose-soft: #f8d7d3;
+  --ok: #1b7a4e;
+  --ok-soft: #d7efe3;
+  --warn: #9a6700;
+  --warn-soft: #f8e8c4;
+  --line: #e4ddd0;
+  --shadow: 0 18px 40px rgba(16, 36, 44, 0.08);
+  --radius: 16px;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --focus: 0 0 0 3px rgba(15, 110, 107, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: var(--font-body);
+  line-height: 1.55;
+}
+
+img,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--teal-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -40px;
+  background: var(--teal-deep);
+  color: #fff;
+  padding: 8px 12px;
+  z-index: 1000;
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.brand-lockup img,
+.brand-lockup svg {
+  width: 36px;
+  height: 36px;
+}
+
+.brand-word {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 11px 18px;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  background: var(--teal);
+  color: #fff;
+}
+
+.btn:hover {
+  background: var(--teal-dark);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.btn-secondary:hover {
+  background: var(--paper);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--teal-dark);
+}
+
+.btn-danger {
+  background: var(--rose);
+}
+
+.btn-warn {
+  background: var(--gold);
+  color: #1d1406;
+}
+
+.btn-small {
+  padding: 7px 12px;
+  font-size: 0.9rem;
+}
+
+.sample-banner {
+  background: #17343a;
+  color: #f4efe6;
+  text-align: center;
+  font-size: 0.88rem;
+  padding: 8px 16px;
+}
+
+.sample-banner strong {
+  color: #f3e2c4;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
